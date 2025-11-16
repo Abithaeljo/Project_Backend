@@ -1,0 +1,298 @@
+D:\abitha training docs\gitcollaboration\.Net-Core-Batch-20-Online\Project-Job Portal\Job_Portal\obj\Debug\net7.0\Job_Portal.csproj.AssemblyReference.cache
+D:\abitha training docs\gitcollaboration\.Net-Core-Batch-20-Online\Project-Job Portal\Job_Portal\obj\Debug\net7.0\rpswa.dswa.cache.json
+D:\abitha training docs\gitcollaboration\.Net-Core-Batch-20-Online\Project-Job Portal\Job_Portal\obj\Debug\net7.0\Job_Portal.GeneratedMSBuildEditorConfig.editorconfig
+D:\abitha training docs\gitcollaboration\.Net-Core-Batch-20-Online\Project-Job Portal\Job_Portal\obj\Debug\net7.0\Job_Portal.AssemblyInfoInputs.cache
+D:\abitha training docs\gitcollaboration\.Net-Core-Batch-20-Online\Project-Job Portal\Job_Portal\obj\Debug\net7.0\Job_Portal.AssemblyInfo.cs
+D:\abitha training docs\gitcollaboration\.Net-Core-Batch-20-Online\Project-Job Portal\Job_Portal\obj\Debug\net7.0\Job_Portal.csproj.CoreCompileInputs.cache
+D:\abitha training docs\gitcollaboration\.Net-Core-Batch-20-Online\Project-Job Portal\Job_Portal\obj\Debug\net7.0\Job_Portal.MvcApplicationPartsAssemblyInfo.cs
+D:\abitha training docs\gitcollaboration\.Net-Core-Batch-20-Online\Project-Job Portal\Job_Portal\obj\Debug\net7.0\Job_Portal.MvcApplicationPartsAssemblyInfo.cache
+D:\abitha training docs\gitcollaboration\.Net-Core-Batch-20-Online\Project-Job Portal\Job_Portal\obj\Debug\net7.0\Job_Portal.sourcelink.json
+D:\abitha training docs\gitcollaboration\.Net-Core-Batch-20-Online\Project-Job Portal\Job_Portal\bin\Debug\net7.0\appsettings.Development.json
+D:\abitha training docs\gitcollaboration\.Net-Core-Batch-20-Online\Project-Job Portal\Job_Portal\bin\Debug\net7.0\appsettings.json
+D:\abitha training docs\gitcollaboration\.Net-Core-Batch-20-Online\Project-Job Portal\Job_Portal\bin\Debug\net7.0\Job_Portal.staticwebassets.endpoints.json
+D:\abitha training docs\gitcollaboration\.Net-Core-Batch-20-Online\Project-Job Portal\Job_Portal\bin\Debug\net7.0\Job_Portal.exe
+D:\abitha training docs\gitcollaboration\.Net-Core-Batch-20-Online\Project-Job Portal\Job_Portal\bin\Debug\net7.0\Job_Portal.deps.json
+D:\abitha training docs\gitcollaboration\.Net-Core-Batch-20-Online\Project-Job Portal\Job_Portal\bin\Debug\net7.0\Job_Portal.runtimeconfig.json
+D:\abitha training docs\gitcollaboration\.Net-Core-Batch-20-Online\Project-Job Portal\Job_Portal\bin\Debug\net7.0\Job_Portal.dll
+D:\abitha training docs\gitcollaboration\.Net-Core-Batch-20-Online\Project-Job Portal\Job_Portal\bin\Debug\net7.0\Job_Portal.pdb
+D:\abitha training docs\gitcollaboration\.Net-Core-Batch-20-Online\Project-Job Portal\Job_Portal\bin\Debug\net7.0\AutoMapper.dll
+D:\abitha training docs\gitcollaboration\.Net-Core-Batch-20-Online\Project-Job Portal\Job_Portal\bin\Debug\net7.0\AutoMapper.Extensions.Microsoft.DependencyInjection.dll
+D:\abitha training docs\gitcollaboration\.Net-Core-Batch-20-Online\Project-Job Portal\Job_Portal\bin\Debug\net7.0\Azure.Core.dll
+D:\abitha training docs\gitcollaboration\.Net-Core-Batch-20-Online\Project-Job Portal\Job_Portal\bin\Debug\net7.0\Azure.Identity.dll
+D:\abitha training docs\gitcollaboration\.Net-Core-Batch-20-Online\Project-Job Portal\Job_Portal\bin\Debug\net7.0\Humanizer.dll
+D:\abitha training docs\gitcollaboration\.Net-Core-Batch-20-Online\Project-Job Portal\Job_Portal\bin\Debug\net7.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+D:\abitha training docs\gitcollaboration\.Net-Core-Batch-20-Online\Project-Job Portal\Job_Portal\bin\Debug\net7.0\Microsoft.AspNetCore.OpenApi.dll
+D:\abitha training docs\gitcollaboration\.Net-Core-Batch-20-Online\Project-Job Portal\Job_Portal\bin\Debug\net7.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\abitha training docs\gitcollaboration\.Net-Core-Batch-20-Online\Project-Job Portal\Job_Portal\bin\Debug\net7.0\Microsoft.Data.SqlClient.dll
+D:\abitha training docs\gitcollaboration\.Net-Core-Batch-20-Online\Project-Job Portal\Job_Portal\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.dll
+D:\abitha training docs\gitcollaboration\.Net-Core-Batch-20-Online\Project-Job Portal\Job_Portal\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\abitha training docs\gitcollaboration\.Net-Core-Batch-20-Online\Project-Job Portal\Job_Portal\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\abitha training docs\gitcollaboration\.Net-Core-Batch-20-Online\Project-Job Portal\Job_Portal\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\abitha training docs\gitcollaboration\.Net-Core-Batch-20-Online\Project-Job Portal\Job_Portal\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\abitha training docs\gitcollaboration\.Net-Core-Batch-20-Online\Project-Job Portal\Job_Portal\bin\Debug\net7.0\Microsoft.Extensions.DependencyModel.dll
+D:\abitha training docs\gitcollaboration\.Net-Core-Batch-20-Online\Project-Job Portal\Job_Portal\bin\Debug\net7.0\Microsoft.Extensions.Primitives.dll
+D:\abitha training docs\gitcollaboration\.Net-Core-Batch-20-Online\Project-Job Portal\Job_Portal\bin\Debug\net7.0\Microsoft.Identity.Client.dll
+D:\abitha training docs\gitcollaboration\.Net-Core-Batch-20-Online\Project-Job Portal\Job_Portal\bin\Debug\net7.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\abitha training docs\gitcollaboration\.Net-Core-Batch-20-Online\Project-Job Portal\Job_Portal\bin\Debug\net7.0\Microsoft.IdentityModel.Abstractions.dll
+D:\abitha training docs\gitcollaboration\.Net-Core-Batch-20-Online\Project-Job Portal\Job_Portal\bin\Debug\net7.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\abitha training docs\gitcollaboration\.Net-Core-Batch-20-Online\Project-Job Portal\Job_Portal\bin\Debug\net7.0\Microsoft.IdentityModel.Logging.dll
+D:\abitha training docs\gitcollaboration\.Net-Core-Batch-20-Online\Project-Job Portal\Job_Portal\bin\Debug\net7.0\Microsoft.IdentityModel.Protocols.dll
+D:\abitha training docs\gitcollaboration\.Net-Core-Batch-20-Online\Project-Job Portal\Job_Portal\bin\Debug\net7.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\abitha training docs\gitcollaboration\.Net-Core-Batch-20-Online\Project-Job Portal\Job_Portal\bin\Debug\net7.0\Microsoft.IdentityModel.Tokens.dll
+D:\abitha training docs\gitcollaboration\.Net-Core-Batch-20-Online\Project-Job Portal\Job_Portal\bin\Debug\net7.0\Microsoft.OpenApi.dll
+D:\abitha training docs\gitcollaboration\.Net-Core-Batch-20-Online\Project-Job Portal\Job_Portal\bin\Debug\net7.0\Microsoft.SqlServer.Server.dll
+D:\abitha training docs\gitcollaboration\.Net-Core-Batch-20-Online\Project-Job Portal\Job_Portal\bin\Debug\net7.0\Microsoft.Win32.SystemEvents.dll
+D:\abitha training docs\gitcollaboration\.Net-Core-Batch-20-Online\Project-Job Portal\Job_Portal\bin\Debug\net7.0\Mono.TextTemplating.dll
+D:\abitha training docs\gitcollaboration\.Net-Core-Batch-20-Online\Project-Job Portal\Job_Portal\bin\Debug\net7.0\Scrutor.dll
+D:\abitha training docs\gitcollaboration\.Net-Core-Batch-20-Online\Project-Job Portal\Job_Portal\bin\Debug\net7.0\Swashbuckle.AspNetCore.Filters.dll
+D:\abitha training docs\gitcollaboration\.Net-Core-Batch-20-Online\Project-Job Portal\Job_Portal\bin\Debug\net7.0\Swashbuckle.AspNetCore.Filters.Abstractions.dll
+D:\abitha training docs\gitcollaboration\.Net-Core-Batch-20-Online\Project-Job Portal\Job_Portal\bin\Debug\net7.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\abitha training docs\gitcollaboration\.Net-Core-Batch-20-Online\Project-Job Portal\Job_Portal\bin\Debug\net7.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\abitha training docs\gitcollaboration\.Net-Core-Batch-20-Online\Project-Job Portal\Job_Portal\bin\Debug\net7.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\abitha training docs\gitcollaboration\.Net-Core-Batch-20-Online\Project-Job Portal\Job_Portal\bin\Debug\net7.0\System.CodeDom.dll
+D:\abitha training docs\gitcollaboration\.Net-Core-Batch-20-Online\Project-Job Portal\Job_Portal\bin\Debug\net7.0\System.Configuration.ConfigurationManager.dll
+D:\abitha training docs\gitcollaboration\.Net-Core-Batch-20-Online\Project-Job Portal\Job_Portal\bin\Debug\net7.0\System.Drawing.Common.dll
+D:\abitha training docs\gitcollaboration\.Net-Core-Batch-20-Online\Project-Job Portal\Job_Portal\bin\Debug\net7.0\System.IdentityModel.Tokens.Jwt.dll
+D:\abitha training docs\gitcollaboration\.Net-Core-Batch-20-Online\Project-Job Portal\Job_Portal\bin\Debug\net7.0\System.Memory.Data.dll
+D:\abitha training docs\gitcollaboration\.Net-Core-Batch-20-Online\Project-Job Portal\Job_Portal\bin\Debug\net7.0\System.Runtime.Caching.dll
+D:\abitha training docs\gitcollaboration\.Net-Core-Batch-20-Online\Project-Job Portal\Job_Portal\bin\Debug\net7.0\System.Security.Cryptography.ProtectedData.dll
+D:\abitha training docs\gitcollaboration\.Net-Core-Batch-20-Online\Project-Job Portal\Job_Portal\bin\Debug\net7.0\System.Security.Permissions.dll
+D:\abitha training docs\gitcollaboration\.Net-Core-Batch-20-Online\Project-Job Portal\Job_Portal\bin\Debug\net7.0\System.Text.Encodings.Web.dll
+D:\abitha training docs\gitcollaboration\.Net-Core-Batch-20-Online\Project-Job Portal\Job_Portal\bin\Debug\net7.0\System.Windows.Extensions.dll
+D:\abitha training docs\gitcollaboration\.Net-Core-Batch-20-Online\Project-Job Portal\Job_Portal\bin\Debug\net7.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\abitha training docs\gitcollaboration\.Net-Core-Batch-20-Online\Project-Job Portal\Job_Portal\bin\Debug\net7.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\abitha training docs\gitcollaboration\.Net-Core-Batch-20-Online\Project-Job Portal\Job_Portal\bin\Debug\net7.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\abitha training docs\gitcollaboration\.Net-Core-Batch-20-Online\Project-Job Portal\Job_Portal\bin\Debug\net7.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\abitha training docs\gitcollaboration\.Net-Core-Batch-20-Online\Project-Job Portal\Job_Portal\bin\Debug\net7.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\abitha training docs\gitcollaboration\.Net-Core-Batch-20-Online\Project-Job Portal\Job_Portal\bin\Debug\net7.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\abitha training docs\gitcollaboration\.Net-Core-Batch-20-Online\Project-Job Portal\Job_Portal\bin\Debug\net7.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+D:\abitha training docs\gitcollaboration\.Net-Core-Batch-20-Online\Project-Job Portal\Job_Portal\bin\Debug\net7.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+D:\abitha training docs\gitcollaboration\.Net-Core-Batch-20-Online\Project-Job Portal\Job_Portal\bin\Debug\net7.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+D:\abitha training docs\gitcollaboration\.Net-Core-Batch-20-Online\Project-Job Portal\Job_Portal\bin\Debug\net7.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+D:\abitha training docs\gitcollaboration\.Net-Core-Batch-20-Online\Project-Job Portal\Job_Portal\bin\Debug\net7.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+D:\abitha training docs\gitcollaboration\.Net-Core-Batch-20-Online\Project-Job Portal\Job_Portal\bin\Debug\net7.0\runtimes\browser\lib\net7.0\System.Text.Encodings.Web.dll
+D:\abitha training docs\gitcollaboration\.Net-Core-Batch-20-Online\Project-Job Portal\Job_Portal\bin\Debug\net7.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+D:\abitha training docs\gitcollaboration\.Net-Core-Batch-20-Online\Project-Job Portal\Job_Portal\bin\Debug\net7.0\Domain.dll
+D:\abitha training docs\gitcollaboration\.Net-Core-Batch-20-Online\Project-Job Portal\Job_Portal\bin\Debug\net7.0\Domain.pdb
+D:\abitha training docs\gitcollaboration\.Net-Core-Batch-20-Online\Project-Job Portal\Job_Portal\obj\Debug\net7.0\rjimswa.dswa.cache.json
+D:\abitha training docs\gitcollaboration\.Net-Core-Batch-20-Online\Project-Job Portal\Job_Portal\obj\Debug\net7.0\rjsmrazor.dswa.cache.json
+D:\abitha training docs\gitcollaboration\.Net-Core-Batch-20-Online\Project-Job Portal\Job_Portal\obj\Debug\net7.0\rjsmcshtml.dswa.cache.json
+D:\abitha training docs\gitcollaboration\.Net-Core-Batch-20-Online\Project-Job Portal\Job_Portal\obj\Debug\net7.0\scopedcss\bundle\Job_Portal.styles.css
+D:\abitha training docs\gitcollaboration\.Net-Core-Batch-20-Online\Project-Job Portal\Job_Portal\obj\Debug\net7.0\staticwebassets.build.json
+D:\abitha training docs\gitcollaboration\.Net-Core-Batch-20-Online\Project-Job Portal\Job_Portal\obj\Debug\net7.0\staticwebassets.build.json.cache
+D:\abitha training docs\gitcollaboration\.Net-Core-Batch-20-Online\Project-Job Portal\Job_Portal\obj\Debug\net7.0\staticwebassets.development.json
+D:\abitha training docs\gitcollaboration\.Net-Core-Batch-20-Online\Project-Job Portal\Job_Portal\obj\Debug\net7.0\staticwebassets.build.endpoints.json
+D:\abitha training docs\gitcollaboration\.Net-Core-Batch-20-Online\Project-Job Portal\Job_Portal\obj\Debug\net7.0\staticwebassets.upToDateCheck.txt
+D:\abitha training docs\gitcollaboration\.Net-Core-Batch-20-Online\Project-Job Portal\Job_Portal\obj\Debug\net7.0\Job_Portal.csproj.Up2Date
+D:\abitha training docs\gitcollaboration\.Net-Core-Batch-20-Online\Project-Job Portal\Job_Portal\obj\Debug\net7.0\Job_Portal.dll
+D:\abitha training docs\gitcollaboration\.Net-Core-Batch-20-Online\Project-Job Portal\Job_Portal\obj\Debug\net7.0\refint\Job_Portal.dll
+D:\abitha training docs\gitcollaboration\.Net-Core-Batch-20-Online\Project-Job Portal\Job_Portal\obj\Debug\net7.0\Job_Portal.pdb
+D:\abitha training docs\gitcollaboration\.Net-Core-Batch-20-Online\Project-Job Portal\Job_Portal\obj\Debug\net7.0\Job_Portal.genruntimeconfig.cache
+D:\abitha training docs\gitcollaboration\.Net-Core-Batch-20-Online\Project-Job Portal\Job_Portal\obj\Debug\net7.0\ref\Job_Portal.dll
+D:\abitha training docs\gitcollaboration\.Net-Core-Batch-20-Online\Project-Job Portal\Job_Portal\bin\Debug\net7.0\BouncyCastle.Cryptography.dll
+D:\abitha training docs\gitcollaboration\.Net-Core-Batch-20-Online\Project-Job Portal\Job_Portal\bin\Debug\net7.0\MailKit.dll
+D:\abitha training docs\gitcollaboration\.Net-Core-Batch-20-Online\Project-Job Portal\Job_Portal\bin\Debug\net7.0\MimeKit.dll
+D:\abitha training docs\gitcollaboration\.Net-Core-Batch-20-Online\Project-Job Portal\Job_Portal\bin\Debug\net7.0\System.Formats.Asn1.dll
+D:\abitha training docs\gitcollaboration\.Net-Core-Batch-20-Online\Project-Job Portal\Job_Portal\bin\Debug\net7.0\System.Security.Cryptography.Pkcs.dll
+D:\abitha training docs\gitcollaboration\.Net-Core-Batch-20-Online\Project-Job Portal\Job_Portal\bin\Debug\net7.0\System.Text.Encoding.CodePages.dll
+D:\abitha training docs\gitcollaboration\.Net-Core-Batch-20-Online\Project-Job Portal\Job_Portal\bin\Debug\net7.0\runtimes\win\lib\net7.0\System.Security.Cryptography.Pkcs.dll
+D:\abitha training docs\gitcollaboration\.Net-Core-Batch-20-Online\Project-Job Portal\Job_Portal\bin\Debug\net7.0\runtimes\win\lib\net7.0\System.Text.Encoding.CodePages.dll
+D:\backup\Project\Project-Job Portal\Job_Portal\bin\Debug\net7.0\appsettings.Development.json
+D:\backup\Project\Project-Job Portal\Job_Portal\bin\Debug\net7.0\appsettings.json
+D:\backup\Project\Project-Job Portal\Job_Portal\bin\Debug\net7.0\Job_Portal.staticwebassets.endpoints.json
+D:\backup\Project\Project-Job Portal\Job_Portal\bin\Debug\net7.0\Job_Portal.exe
+D:\backup\Project\Project-Job Portal\Job_Portal\bin\Debug\net7.0\Job_Portal.deps.json
+D:\backup\Project\Project-Job Portal\Job_Portal\bin\Debug\net7.0\Job_Portal.runtimeconfig.json
+D:\backup\Project\Project-Job Portal\Job_Portal\bin\Debug\net7.0\Job_Portal.dll
+D:\backup\Project\Project-Job Portal\Job_Portal\bin\Debug\net7.0\Job_Portal.pdb
+D:\backup\Project\Project-Job Portal\Job_Portal\bin\Debug\net7.0\AutoMapper.dll
+D:\backup\Project\Project-Job Portal\Job_Portal\bin\Debug\net7.0\AutoMapper.Extensions.Microsoft.DependencyInjection.dll
+D:\backup\Project\Project-Job Portal\Job_Portal\bin\Debug\net7.0\Azure.Core.dll
+D:\backup\Project\Project-Job Portal\Job_Portal\bin\Debug\net7.0\Azure.Identity.dll
+D:\backup\Project\Project-Job Portal\Job_Portal\bin\Debug\net7.0\BouncyCastle.Cryptography.dll
+D:\backup\Project\Project-Job Portal\Job_Portal\bin\Debug\net7.0\Humanizer.dll
+D:\backup\Project\Project-Job Portal\Job_Portal\bin\Debug\net7.0\MailKit.dll
+D:\backup\Project\Project-Job Portal\Job_Portal\bin\Debug\net7.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+D:\backup\Project\Project-Job Portal\Job_Portal\bin\Debug\net7.0\Microsoft.AspNetCore.OpenApi.dll
+D:\backup\Project\Project-Job Portal\Job_Portal\bin\Debug\net7.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\backup\Project\Project-Job Portal\Job_Portal\bin\Debug\net7.0\Microsoft.Data.SqlClient.dll
+D:\backup\Project\Project-Job Portal\Job_Portal\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.dll
+D:\backup\Project\Project-Job Portal\Job_Portal\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\backup\Project\Project-Job Portal\Job_Portal\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\backup\Project\Project-Job Portal\Job_Portal\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\backup\Project\Project-Job Portal\Job_Portal\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\backup\Project\Project-Job Portal\Job_Portal\bin\Debug\net7.0\Microsoft.Extensions.DependencyModel.dll
+D:\backup\Project\Project-Job Portal\Job_Portal\bin\Debug\net7.0\Microsoft.Extensions.Primitives.dll
+D:\backup\Project\Project-Job Portal\Job_Portal\bin\Debug\net7.0\Microsoft.Identity.Client.dll
+D:\backup\Project\Project-Job Portal\Job_Portal\bin\Debug\net7.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\backup\Project\Project-Job Portal\Job_Portal\bin\Debug\net7.0\Microsoft.IdentityModel.Abstractions.dll
+D:\backup\Project\Project-Job Portal\Job_Portal\bin\Debug\net7.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\backup\Project\Project-Job Portal\Job_Portal\bin\Debug\net7.0\Microsoft.IdentityModel.Logging.dll
+D:\backup\Project\Project-Job Portal\Job_Portal\bin\Debug\net7.0\Microsoft.IdentityModel.Protocols.dll
+D:\backup\Project\Project-Job Portal\Job_Portal\bin\Debug\net7.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\backup\Project\Project-Job Portal\Job_Portal\bin\Debug\net7.0\Microsoft.IdentityModel.Tokens.dll
+D:\backup\Project\Project-Job Portal\Job_Portal\bin\Debug\net7.0\Microsoft.OpenApi.dll
+D:\backup\Project\Project-Job Portal\Job_Portal\bin\Debug\net7.0\Microsoft.SqlServer.Server.dll
+D:\backup\Project\Project-Job Portal\Job_Portal\bin\Debug\net7.0\Microsoft.Win32.SystemEvents.dll
+D:\backup\Project\Project-Job Portal\Job_Portal\bin\Debug\net7.0\MimeKit.dll
+D:\backup\Project\Project-Job Portal\Job_Portal\bin\Debug\net7.0\Mono.TextTemplating.dll
+D:\backup\Project\Project-Job Portal\Job_Portal\bin\Debug\net7.0\Scrutor.dll
+D:\backup\Project\Project-Job Portal\Job_Portal\bin\Debug\net7.0\Swashbuckle.AspNetCore.Filters.dll
+D:\backup\Project\Project-Job Portal\Job_Portal\bin\Debug\net7.0\Swashbuckle.AspNetCore.Filters.Abstractions.dll
+D:\backup\Project\Project-Job Portal\Job_Portal\bin\Debug\net7.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\backup\Project\Project-Job Portal\Job_Portal\bin\Debug\net7.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\backup\Project\Project-Job Portal\Job_Portal\bin\Debug\net7.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\backup\Project\Project-Job Portal\Job_Portal\bin\Debug\net7.0\System.CodeDom.dll
+D:\backup\Project\Project-Job Portal\Job_Portal\bin\Debug\net7.0\System.Configuration.ConfigurationManager.dll
+D:\backup\Project\Project-Job Portal\Job_Portal\bin\Debug\net7.0\System.Drawing.Common.dll
+D:\backup\Project\Project-Job Portal\Job_Portal\bin\Debug\net7.0\System.Formats.Asn1.dll
+D:\backup\Project\Project-Job Portal\Job_Portal\bin\Debug\net7.0\System.IdentityModel.Tokens.Jwt.dll
+D:\backup\Project\Project-Job Portal\Job_Portal\bin\Debug\net7.0\System.Memory.Data.dll
+D:\backup\Project\Project-Job Portal\Job_Portal\bin\Debug\net7.0\System.Runtime.Caching.dll
+D:\backup\Project\Project-Job Portal\Job_Portal\bin\Debug\net7.0\System.Security.Cryptography.Pkcs.dll
+D:\backup\Project\Project-Job Portal\Job_Portal\bin\Debug\net7.0\System.Security.Cryptography.ProtectedData.dll
+D:\backup\Project\Project-Job Portal\Job_Portal\bin\Debug\net7.0\System.Security.Permissions.dll
+D:\backup\Project\Project-Job Portal\Job_Portal\bin\Debug\net7.0\System.Text.Encoding.CodePages.dll
+D:\backup\Project\Project-Job Portal\Job_Portal\bin\Debug\net7.0\System.Text.Encodings.Web.dll
+D:\backup\Project\Project-Job Portal\Job_Portal\bin\Debug\net7.0\System.Windows.Extensions.dll
+D:\backup\Project\Project-Job Portal\Job_Portal\bin\Debug\net7.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\backup\Project\Project-Job Portal\Job_Portal\bin\Debug\net7.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\backup\Project\Project-Job Portal\Job_Portal\bin\Debug\net7.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\backup\Project\Project-Job Portal\Job_Portal\bin\Debug\net7.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\backup\Project\Project-Job Portal\Job_Portal\bin\Debug\net7.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\backup\Project\Project-Job Portal\Job_Portal\bin\Debug\net7.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\backup\Project\Project-Job Portal\Job_Portal\bin\Debug\net7.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+D:\backup\Project\Project-Job Portal\Job_Portal\bin\Debug\net7.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+D:\backup\Project\Project-Job Portal\Job_Portal\bin\Debug\net7.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+D:\backup\Project\Project-Job Portal\Job_Portal\bin\Debug\net7.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+D:\backup\Project\Project-Job Portal\Job_Portal\bin\Debug\net7.0\runtimes\win\lib\net7.0\System.Security.Cryptography.Pkcs.dll
+D:\backup\Project\Project-Job Portal\Job_Portal\bin\Debug\net7.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+D:\backup\Project\Project-Job Portal\Job_Portal\bin\Debug\net7.0\runtimes\win\lib\net7.0\System.Text.Encoding.CodePages.dll
+D:\backup\Project\Project-Job Portal\Job_Portal\bin\Debug\net7.0\runtimes\browser\lib\net7.0\System.Text.Encodings.Web.dll
+D:\backup\Project\Project-Job Portal\Job_Portal\bin\Debug\net7.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+D:\backup\Project\Project-Job Portal\Job_Portal\bin\Debug\net7.0\Domain.dll
+D:\backup\Project\Project-Job Portal\Job_Portal\bin\Debug\net7.0\Domain.pdb
+D:\backup\Project\Project-Job Portal\Job_Portal\obj\Debug\net7.0\Job_Portal.csproj.AssemblyReference.cache
+D:\backup\Project\Project-Job Portal\Job_Portal\obj\Debug\net7.0\rpswa.dswa.cache.json
+D:\backup\Project\Project-Job Portal\Job_Portal\obj\Debug\net7.0\Job_Portal.GeneratedMSBuildEditorConfig.editorconfig
+D:\backup\Project\Project-Job Portal\Job_Portal\obj\Debug\net7.0\Job_Portal.AssemblyInfoInputs.cache
+D:\backup\Project\Project-Job Portal\Job_Portal\obj\Debug\net7.0\Job_Portal.AssemblyInfo.cs
+D:\backup\Project\Project-Job Portal\Job_Portal\obj\Debug\net7.0\Job_Portal.csproj.CoreCompileInputs.cache
+D:\backup\Project\Project-Job Portal\Job_Portal\obj\Debug\net7.0\Job_Portal.MvcApplicationPartsAssemblyInfo.cs
+D:\backup\Project\Project-Job Portal\Job_Portal\obj\Debug\net7.0\Job_Portal.MvcApplicationPartsAssemblyInfo.cache
+D:\backup\Project\Project-Job Portal\Job_Portal\obj\Debug\net7.0\rjimswa.dswa.cache.json
+D:\backup\Project\Project-Job Portal\Job_Portal\obj\Debug\net7.0\rjsmrazor.dswa.cache.json
+D:\backup\Project\Project-Job Portal\Job_Portal\obj\Debug\net7.0\rjsmcshtml.dswa.cache.json
+D:\backup\Project\Project-Job Portal\Job_Portal\obj\Debug\net7.0\scopedcss\bundle\Job_Portal.styles.css
+D:\backup\Project\Project-Job Portal\Job_Portal\obj\Debug\net7.0\staticwebassets.build.json
+D:\backup\Project\Project-Job Portal\Job_Portal\obj\Debug\net7.0\staticwebassets.build.json.cache
+D:\backup\Project\Project-Job Portal\Job_Portal\obj\Debug\net7.0\staticwebassets.development.json
+D:\backup\Project\Project-Job Portal\Job_Portal\obj\Debug\net7.0\staticwebassets.build.endpoints.json
+D:\backup\Project\Project-Job Portal\Job_Portal\obj\Debug\net7.0\staticwebassets.upToDateCheck.txt
+D:\backup\Project\Project-Job Portal\Job_Portal\obj\Debug\net7.0\Job_Portal.csproj.Up2Date
+D:\backup\Project\Project-Job Portal\Job_Portal\obj\Debug\net7.0\Job_Portal.dll
+D:\backup\Project\Project-Job Portal\Job_Portal\obj\Debug\net7.0\refint\Job_Portal.dll
+D:\backup\Project\Project-Job Portal\Job_Portal\obj\Debug\net7.0\Job_Portal.pdb
+D:\backup\Project\Project-Job Portal\Job_Portal\obj\Debug\net7.0\Job_Portal.genruntimeconfig.cache
+D:\backup\Project\Project-Job Portal\Job_Portal\obj\Debug\net7.0\ref\Job_Portal.dll
+D:\backup\Project-Job Portal-see\Job_Portal\obj\Debug\net7.0\Job_Portal.csproj.AssemblyReference.cache
+D:\backup\Project-Job Portal-see\Job_Portal\obj\Debug\net7.0\rpswa.dswa.cache.json
+D:\backup\Project-Job Portal-see\Job_Portal\obj\Debug\net7.0\Job_Portal.GeneratedMSBuildEditorConfig.editorconfig
+D:\backup\Project-Job Portal-see\Job_Portal\obj\Debug\net7.0\Job_Portal.AssemblyInfoInputs.cache
+D:\backup\Project-Job Portal-see\Job_Portal\obj\Debug\net7.0\Job_Portal.AssemblyInfo.cs
+D:\backup\Project-Job Portal-see\Job_Portal\obj\Debug\net7.0\Job_Portal.csproj.CoreCompileInputs.cache
+D:\backup\Project-Job Portal-see\Job_Portal\obj\Debug\net7.0\Job_Portal.MvcApplicationPartsAssemblyInfo.cs
+D:\backup\Project-Job Portal-see\Job_Portal\obj\Debug\net7.0\Job_Portal.MvcApplicationPartsAssemblyInfo.cache
+D:\backup\Project-Job Portal-see\Job_Portal\obj\Debug\net7.0\Job_Portal.dll
+D:\backup\Project-Job Portal-see\Job_Portal\obj\Debug\net7.0\refint\Job_Portal.dll
+D:\backup\Project-Job Portal-see\Job_Portal\obj\Debug\net7.0\Job_Portal.pdb
+D:\backup\Project-Job Portal-see\Job_Portal\bin\Debug\net7.0\appsettings.Development.json
+D:\backup\Project-Job Portal-see\Job_Portal\bin\Debug\net7.0\appsettings.json
+D:\backup\Project-Job Portal-see\Job_Portal\bin\Debug\net7.0\Job_Portal.staticwebassets.endpoints.json
+D:\backup\Project-Job Portal-see\Job_Portal\bin\Debug\net7.0\Job_Portal.exe
+D:\backup\Project-Job Portal-see\Job_Portal\bin\Debug\net7.0\Job_Portal.deps.json
+D:\backup\Project-Job Portal-see\Job_Portal\bin\Debug\net7.0\Job_Portal.runtimeconfig.json
+D:\backup\Project-Job Portal-see\Job_Portal\bin\Debug\net7.0\Job_Portal.dll
+D:\backup\Project-Job Portal-see\Job_Portal\bin\Debug\net7.0\Job_Portal.pdb
+D:\backup\Project-Job Portal-see\Job_Portal\bin\Debug\net7.0\AutoMapper.dll
+D:\backup\Project-Job Portal-see\Job_Portal\bin\Debug\net7.0\AutoMapper.Extensions.Microsoft.DependencyInjection.dll
+D:\backup\Project-Job Portal-see\Job_Portal\bin\Debug\net7.0\Azure.Core.dll
+D:\backup\Project-Job Portal-see\Job_Portal\bin\Debug\net7.0\Azure.Identity.dll
+D:\backup\Project-Job Portal-see\Job_Portal\bin\Debug\net7.0\BouncyCastle.Cryptography.dll
+D:\backup\Project-Job Portal-see\Job_Portal\bin\Debug\net7.0\Humanizer.dll
+D:\backup\Project-Job Portal-see\Job_Portal\bin\Debug\net7.0\MailKit.dll
+D:\backup\Project-Job Portal-see\Job_Portal\bin\Debug\net7.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+D:\backup\Project-Job Portal-see\Job_Portal\bin\Debug\net7.0\Microsoft.AspNetCore.OpenApi.dll
+D:\backup\Project-Job Portal-see\Job_Portal\bin\Debug\net7.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\backup\Project-Job Portal-see\Job_Portal\bin\Debug\net7.0\Microsoft.Data.SqlClient.dll
+D:\backup\Project-Job Portal-see\Job_Portal\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.dll
+D:\backup\Project-Job Portal-see\Job_Portal\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\backup\Project-Job Portal-see\Job_Portal\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\backup\Project-Job Portal-see\Job_Portal\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\backup\Project-Job Portal-see\Job_Portal\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\backup\Project-Job Portal-see\Job_Portal\bin\Debug\net7.0\Microsoft.Extensions.DependencyModel.dll
+D:\backup\Project-Job Portal-see\Job_Portal\bin\Debug\net7.0\Microsoft.Extensions.Primitives.dll
+D:\backup\Project-Job Portal-see\Job_Portal\bin\Debug\net7.0\Microsoft.Identity.Client.dll
+D:\backup\Project-Job Portal-see\Job_Portal\bin\Debug\net7.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\backup\Project-Job Portal-see\Job_Portal\bin\Debug\net7.0\Microsoft.IdentityModel.Abstractions.dll
+D:\backup\Project-Job Portal-see\Job_Portal\bin\Debug\net7.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\backup\Project-Job Portal-see\Job_Portal\bin\Debug\net7.0\Microsoft.IdentityModel.Logging.dll
+D:\backup\Project-Job Portal-see\Job_Portal\bin\Debug\net7.0\Microsoft.IdentityModel.Protocols.dll
+D:\backup\Project-Job Portal-see\Job_Portal\bin\Debug\net7.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\backup\Project-Job Portal-see\Job_Portal\bin\Debug\net7.0\Microsoft.IdentityModel.Tokens.dll
+D:\backup\Project-Job Portal-see\Job_Portal\bin\Debug\net7.0\Microsoft.OpenApi.dll
+D:\backup\Project-Job Portal-see\Job_Portal\bin\Debug\net7.0\Microsoft.SqlServer.Server.dll
+D:\backup\Project-Job Portal-see\Job_Portal\bin\Debug\net7.0\Microsoft.Win32.SystemEvents.dll
+D:\backup\Project-Job Portal-see\Job_Portal\bin\Debug\net7.0\MimeKit.dll
+D:\backup\Project-Job Portal-see\Job_Portal\bin\Debug\net7.0\Mono.TextTemplating.dll
+D:\backup\Project-Job Portal-see\Job_Portal\bin\Debug\net7.0\Scrutor.dll
+D:\backup\Project-Job Portal-see\Job_Portal\bin\Debug\net7.0\Swashbuckle.AspNetCore.Filters.dll
+D:\backup\Project-Job Portal-see\Job_Portal\bin\Debug\net7.0\Swashbuckle.AspNetCore.Filters.Abstractions.dll
+D:\backup\Project-Job Portal-see\Job_Portal\bin\Debug\net7.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\backup\Project-Job Portal-see\Job_Portal\bin\Debug\net7.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\backup\Project-Job Portal-see\Job_Portal\bin\Debug\net7.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\backup\Project-Job Portal-see\Job_Portal\bin\Debug\net7.0\System.CodeDom.dll
+D:\backup\Project-Job Portal-see\Job_Portal\bin\Debug\net7.0\System.Configuration.ConfigurationManager.dll
+D:\backup\Project-Job Portal-see\Job_Portal\bin\Debug\net7.0\System.Drawing.Common.dll
+D:\backup\Project-Job Portal-see\Job_Portal\bin\Debug\net7.0\System.Formats.Asn1.dll
+D:\backup\Project-Job Portal-see\Job_Portal\bin\Debug\net7.0\System.IdentityModel.Tokens.Jwt.dll
+D:\backup\Project-Job Portal-see\Job_Portal\bin\Debug\net7.0\System.Memory.Data.dll
+D:\backup\Project-Job Portal-see\Job_Portal\bin\Debug\net7.0\System.Runtime.Caching.dll
+D:\backup\Project-Job Portal-see\Job_Portal\bin\Debug\net7.0\System.Security.Cryptography.Pkcs.dll
+D:\backup\Project-Job Portal-see\Job_Portal\bin\Debug\net7.0\System.Security.Cryptography.ProtectedData.dll
+D:\backup\Project-Job Portal-see\Job_Portal\bin\Debug\net7.0\System.Security.Permissions.dll
+D:\backup\Project-Job Portal-see\Job_Portal\bin\Debug\net7.0\System.Text.Encoding.CodePages.dll
+D:\backup\Project-Job Portal-see\Job_Portal\bin\Debug\net7.0\System.Text.Encodings.Web.dll
+D:\backup\Project-Job Portal-see\Job_Portal\bin\Debug\net7.0\System.Windows.Extensions.dll
+D:\backup\Project-Job Portal-see\Job_Portal\bin\Debug\net7.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\backup\Project-Job Portal-see\Job_Portal\bin\Debug\net7.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\backup\Project-Job Portal-see\Job_Portal\bin\Debug\net7.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\backup\Project-Job Portal-see\Job_Portal\bin\Debug\net7.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\backup\Project-Job Portal-see\Job_Portal\bin\Debug\net7.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\backup\Project-Job Portal-see\Job_Portal\bin\Debug\net7.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\backup\Project-Job Portal-see\Job_Portal\bin\Debug\net7.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+D:\backup\Project-Job Portal-see\Job_Portal\bin\Debug\net7.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+D:\backup\Project-Job Portal-see\Job_Portal\bin\Debug\net7.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+D:\backup\Project-Job Portal-see\Job_Portal\bin\Debug\net7.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+D:\backup\Project-Job Portal-see\Job_Portal\bin\Debug\net7.0\runtimes\win\lib\net7.0\System.Security.Cryptography.Pkcs.dll
+D:\backup\Project-Job Portal-see\Job_Portal\bin\Debug\net7.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+D:\backup\Project-Job Portal-see\Job_Portal\bin\Debug\net7.0\runtimes\win\lib\net7.0\System.Text.Encoding.CodePages.dll
+D:\backup\Project-Job Portal-see\Job_Portal\bin\Debug\net7.0\runtimes\browser\lib\net7.0\System.Text.Encodings.Web.dll
+D:\backup\Project-Job Portal-see\Job_Portal\bin\Debug\net7.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+D:\backup\Project-Job Portal-see\Job_Portal\bin\Debug\net7.0\Domain.dll
+D:\backup\Project-Job Portal-see\Job_Portal\bin\Debug\net7.0\Domain.pdb
+D:\backup\Project-Job Portal-see\Job_Portal\obj\Debug\net7.0\rjimswa.dswa.cache.json
+D:\backup\Project-Job Portal-see\Job_Portal\obj\Debug\net7.0\rjsmrazor.dswa.cache.json
+D:\backup\Project-Job Portal-see\Job_Portal\obj\Debug\net7.0\rjsmcshtml.dswa.cache.json
+D:\backup\Project-Job Portal-see\Job_Portal\obj\Debug\net7.0\scopedcss\bundle\Job_Portal.styles.css
+D:\backup\Project-Job Portal-see\Job_Portal\obj\Debug\net7.0\staticwebassets.build.json
+D:\backup\Project-Job Portal-see\Job_Portal\obj\Debug\net7.0\staticwebassets.build.json.cache
+D:\backup\Project-Job Portal-see\Job_Portal\obj\Debug\net7.0\staticwebassets.development.json
+D:\backup\Project-Job Portal-see\Job_Portal\obj\Debug\net7.0\staticwebassets.build.endpoints.json
+D:\backup\Project-Job Portal-see\Job_Portal\obj\Debug\net7.0\staticwebassets.upToDateCheck.txt
+D:\backup\Project-Job Portal-see\Job_Portal\obj\Debug\net7.0\Job_Portal.csproj.Up2Date
+D:\backup\Project-Job Portal-see\Job_Portal\obj\Debug\net7.0\Job_Portal.genruntimeconfig.cache
+D:\backup\Project-Job Portal-see\Job_Portal\obj\Debug\net7.0\ref\Job_Portal.dll
+D:\backup\Project-Job Portal-see\Job_Portal\bin\Debug\net7.0\BCrypt.Net-Next.dll
+D:\abitha training docs\gitcollaboration\.Net-Core-Batch-20-Online\Project-Job Portal\Job_Portal\bin\Debug\net7.0\BCrypt.Net-Next.dll
+D:\abitha training docs\gitcollaboration\.Net-Core-Batch-20-Online\Project-Job Portal\Job_Portal\bin\Debug\net7.0\Job_Portal.staticwebassets.runtime.json

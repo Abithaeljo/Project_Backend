@@ -1,0 +1,43 @@
+D:\abitha training docs\gitcollaboration\.Net-Core-Batch-20-Online\Project-Job Portal\Domain\bin\Debug\net7.0\Domain.deps.json
+D:\abitha training docs\gitcollaboration\.Net-Core-Batch-20-Online\Project-Job Portal\Domain\bin\Debug\net7.0\Domain.runtimeconfig.json
+D:\abitha training docs\gitcollaboration\.Net-Core-Batch-20-Online\Project-Job Portal\Domain\bin\Debug\net7.0\Domain.dll
+D:\abitha training docs\gitcollaboration\.Net-Core-Batch-20-Online\Project-Job Portal\Domain\bin\Debug\net7.0\Domain.pdb
+D:\abitha training docs\gitcollaboration\.Net-Core-Batch-20-Online\Project-Job Portal\Domain\obj\Debug\net7.0\Domain.csproj.AssemblyReference.cache
+D:\abitha training docs\gitcollaboration\.Net-Core-Batch-20-Online\Project-Job Portal\Domain\obj\Debug\net7.0\Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\abitha training docs\gitcollaboration\.Net-Core-Batch-20-Online\Project-Job Portal\Domain\obj\Debug\net7.0\Domain.AssemblyInfoInputs.cache
+D:\abitha training docs\gitcollaboration\.Net-Core-Batch-20-Online\Project-Job Portal\Domain\obj\Debug\net7.0\Domain.AssemblyInfo.cs
+D:\abitha training docs\gitcollaboration\.Net-Core-Batch-20-Online\Project-Job Portal\Domain\obj\Debug\net7.0\Domain.csproj.CoreCompileInputs.cache
+D:\abitha training docs\gitcollaboration\.Net-Core-Batch-20-Online\Project-Job Portal\Domain\obj\Debug\net7.0\Domain.sourcelink.json
+D:\abitha training docs\gitcollaboration\.Net-Core-Batch-20-Online\Project-Job Portal\Domain\obj\Debug\net7.0\Domain.dll
+D:\abitha training docs\gitcollaboration\.Net-Core-Batch-20-Online\Project-Job Portal\Domain\obj\Debug\net7.0\refint\Domain.dll
+D:\abitha training docs\gitcollaboration\.Net-Core-Batch-20-Online\Project-Job Portal\Domain\obj\Debug\net7.0\Domain.pdb
+D:\abitha training docs\gitcollaboration\.Net-Core-Batch-20-Online\Project-Job Portal\Domain\obj\Debug\net7.0\Domain.genruntimeconfig.cache
+D:\abitha training docs\gitcollaboration\.Net-Core-Batch-20-Online\Project-Job Portal\Domain\obj\Debug\net7.0\ref\Domain.dll
+D:\backup\Project\Project-Job Portal\Domain\bin\Debug\net7.0\Domain.deps.json
+D:\backup\Project\Project-Job Portal\Domain\bin\Debug\net7.0\Domain.runtimeconfig.json
+D:\backup\Project\Project-Job Portal\Domain\bin\Debug\net7.0\Domain.dll
+D:\backup\Project\Project-Job Portal\Domain\bin\Debug\net7.0\Domain.pdb
+D:\backup\Project\Project-Job Portal\Domain\obj\Debug\net7.0\Domain.csproj.AssemblyReference.cache
+D:\backup\Project\Project-Job Portal\Domain\obj\Debug\net7.0\Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\backup\Project\Project-Job Portal\Domain\obj\Debug\net7.0\Domain.AssemblyInfoInputs.cache
+D:\backup\Project\Project-Job Portal\Domain\obj\Debug\net7.0\Domain.AssemblyInfo.cs
+D:\backup\Project\Project-Job Portal\Domain\obj\Debug\net7.0\Domain.csproj.CoreCompileInputs.cache
+D:\backup\Project\Project-Job Portal\Domain\obj\Debug\net7.0\Domain.dll
+D:\backup\Project\Project-Job Portal\Domain\obj\Debug\net7.0\refint\Domain.dll
+D:\backup\Project\Project-Job Portal\Domain\obj\Debug\net7.0\Domain.pdb
+D:\backup\Project\Project-Job Portal\Domain\obj\Debug\net7.0\Domain.genruntimeconfig.cache
+D:\backup\Project\Project-Job Portal\Domain\obj\Debug\net7.0\ref\Domain.dll
+D:\backup\Project-Job Portal-see\Domain\obj\Debug\net7.0\Domain.csproj.AssemblyReference.cache
+D:\backup\Project-Job Portal-see\Domain\obj\Debug\net7.0\Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\backup\Project-Job Portal-see\Domain\obj\Debug\net7.0\Domain.AssemblyInfoInputs.cache
+D:\backup\Project-Job Portal-see\Domain\obj\Debug\net7.0\Domain.AssemblyInfo.cs
+D:\backup\Project-Job Portal-see\Domain\obj\Debug\net7.0\Domain.csproj.CoreCompileInputs.cache
+D:\backup\Project-Job Portal-see\Domain\obj\Debug\net7.0\Domain.dll
+D:\backup\Project-Job Portal-see\Domain\obj\Debug\net7.0\refint\Domain.dll
+D:\backup\Project-Job Portal-see\Domain\obj\Debug\net7.0\Domain.pdb
+D:\backup\Project-Job Portal-see\Domain\bin\Debug\net7.0\Domain.deps.json
+D:\backup\Project-Job Portal-see\Domain\bin\Debug\net7.0\Domain.runtimeconfig.json
+D:\backup\Project-Job Portal-see\Domain\bin\Debug\net7.0\Domain.dll
+D:\backup\Project-Job Portal-see\Domain\bin\Debug\net7.0\Domain.pdb
+D:\backup\Project-Job Portal-see\Domain\obj\Debug\net7.0\Domain.genruntimeconfig.cache
+D:\backup\Project-Job Portal-see\Domain\obj\Debug\net7.0\ref\Domain.dll
